@@ -1,2 +1,1 @@
-# My_Portfolio
-Personal Portfolio Website using HTML, CSS and JavaScript
+#c:\Users\SIE202608DS02\Downloads\WhatsApp Image 2026-11-09 at 11.48.50.jpeg

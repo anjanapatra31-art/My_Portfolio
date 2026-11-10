@@ -1,83 +1,267 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+
+    <title>Anjana Patra | AI Data Science Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <nav>
-        <h2>My Portfolio</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">ANJANA<span>.</span></a>
 
-    <section id="home">
-        <h1>Hello, Anjana Patra</h1>
-        <h2>AI Data Science Enthusiast</h2>
-        <p>Welcome to my personal portfolio website.</p>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Anjana Patra</h1>
+
+            <h2>AI & Data Science Enthusiast</h2>
+
+            <p class="hero-description">
+                Computer Science Graduate passionate about
+                Data Science, Machine Learning and Artificial Intelligence.
+                I enjoy transforming data into meaningful insights
+                and building intelligent solutions.
+            </p>
+
+            <div class="hero-buttons">
+    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+    <a href="Anjana_Patra_Resume.pdf" class="btn secondary-btn" download>
+        Download Resume
+    </a>
+</div>
+        </div>
+
+        <div class="hero-card">
+
+<img src="./profile.jpeg" alt="Anjana Patra" class="profile-image">
+    <h3>Anjana Patra</h3>
+    <p>Computer Science Graduate</p>
+    
+</div>
+        
     </section>
 
-    <section id="education">
-    <h1>My Education</h1>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
 
-    <h3>B.Tech - Computer Science and Engineering</h3>
-    <p>Konark Institute of Science and Technology, Bhubaneswar</p>
-    <p>2020 - 2024 | CGPA: 7.79</p>
-</section>
+        <div class="about-content">
+            <p>
+                I am a Computer Science and Engineering graduate
+                with a strong interest in Artificial Intelligence
+                and Data Science.
+            </p>
 
-    <section id="skills">
-    <h1>My Skills</h1>
+            <p>
+                I have foundational knowledge of Python,
+                Data Analysis and Machine Learning. I enjoy
+                learning new technologies and applying my
+                knowledge to practical projects.
+            </p>
 
-    <p>Programming: Python, C++, C, Java</p>
-    <p>Data Analysis: Pandas, NumPy, MS Excel</p>
-    <p>Machine Learning: Linear Regression, Classification</p>
-    <p>Tools: Jupyter Notebook, MySQL</p>
-</section>
-
-    <section id="education">
-        <h1>Education</h1>
-        <p>B.Tech in Computer Science and Engineering</p>
-        <p>Konark Institute of Science and Technology</p>
-        <p>2020 - 2024</p>
+            <p>
+                My goal is to grow as an AI Data Scientist
+                and contribute to data-driven solutions.
+            </p>
+        </div>
     </section>
 
-   <section id="projects">
-    <h1>My Projects</h1>
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <p class="section-label">WHAT I KNOW</p>
+        <h2 class="section-title">Technical Skills</h2>
 
-    <h3>Student Marks Prediction</h3>
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python</p>
+                <p>C++</p>
+                <p>C</p>
+                <p>Java</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Analysis</h3>
+                <p>NumPy</p>
+                <p>Pandas</p>
+                <p>MS Excel</p>
+                <p>Data Cleaning</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Linear Regression</p>
+                <p>Classification</p>
+                <p>Model Evaluation</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools & Technologies</h3>
+                <p>Jupyter Notebook</p>
+                <p>MySQL</p>
+                <p>Flask</p>
+                <p>Git & GitHub</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <p class="section-label">MY ACADEMIC BACKGROUND</p>
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+            <span class="year">2020 – 2024</span>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Konark Institute of Science and Technology, Bhubaneswar</p>
+            <strong>CGPA: 7.79</strong>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <p class="section-label">WHAT I HAVE BUILT</p>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <span class="project-number">01</span>
+                <h3>Student Marks Prediction</h3>
+
+                <p>
+                    A Machine Learning application that predicts
+                    student marks using study hours, previous
+                    marks and sleep hours.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>Pandas</span>
+                    <span>Scikit-learn</span>
+                </div>
+
+                <a href="https://student-marks-prediction-hlj3.onrender.com"
+                   target="_blank" rel="noopener noreferrer">
+                    View  Project →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <span class="project-number">02</span>
+                <h3>IoT Fire & Gas Detection</h3>
+
+                <p>
+                    An academic project focused on IoT-based
+                    fire and gas detection. Project details
+                    and implementation can be added here.
+                </p>
+
+                <div class="tags">
+                    <span>IoT</span>
+                    <span>Hardware</span>
+                    <span>Sensor Technology</span>
+                </div>
+
+                <p class="project-note">Academic Project</p>
+            </div>
+
+        </div>
+    </section>
+
+   
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+
+    <p class="section-label">LET'S CONNECT</p>
+
+    <h2 class="section-title">Contact Me</h2>
+
     <p>
-        A Machine Learning project that predicts student marks
-        using study hours, previous marks and sleep hours.
+        I am interested in learning, collaborating
+        and exploring opportunities in AI and Data Science.
     </p>
 
-    <p>Technologies: Python, Flask, Pandas, Scikit-learn</p>
+    <div class="contact-details">
 
-    <a href="https://student-marks-prediction-hlj3.onrender.com"
-       target="_blank">
-       View Live Project
-    </a>
+        <p>
+            Email:
+            <a href="mailto:anjanapatra31@gmail.com">
+                anjanapatra31@gmail.com
+            </a>
+        </p>
+
+        <p>Phone: 7749852842</p>
+
+        <p>Location: Odisha, India</p>
+
+    </div>
+
+    <div class="social-links">
+
+        <a href="https://github.com/anjanapatra31-art"
+           target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/anjana-patra-04bb202a1/"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
+
+    </div>
+
 </section>
 
-    <section id="contact">
-    <h1>Contact Me</h1>
 
-    <p>Email: anjanapatra31@gmail.com</p>
-    <p>Phone: 7749852842</p>
-    <p>Location: Odisha, India</p>
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Anjana Patra. All Rights Reserved.</p>
+    </footer>
 
-    <p>Interested in AI, Data Science and Software Development.</p>
-</section>
     <script src="script.js"></script>
 
 </body>
-</html>
+</html><div class="social-links">
+
+    <a href="https://github.com/anjanapatra31-art"
+       target="_blank" rel="noopener noreferrer">
+       GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/anjana-patra-04bb202a1/"
+       target="_blank" rel="noopener noreferrer">
+       LinkedIn
+    </a>
+
+</div>
